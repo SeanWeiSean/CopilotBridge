@@ -40,6 +40,33 @@ model_list:
   - model_name: gpt-5.4
     litellm_params:
       model: github_copilot/gpt-5.4
+  - model_name: gpt-5.5
+    model_info:
+      mode: responses
+    litellm_params:
+      model: github_copilot/gpt-5.5
+      extra_headers: &latest_copilot_headers
+        editor-version: vscode/1.100.0
+        editor-plugin-version: copilot-chat/0.32.0
+        user-agent: GitHubCopilotChat/0.32.0
+  - model_name: gpt-5.6-sol
+    model_info:
+      mode: responses
+    litellm_params:
+      model: github_copilot/gpt-5.6-sol
+      extra_headers: *latest_copilot_headers
+  - model_name: gpt-5.6-terra
+    model_info:
+      mode: responses
+    litellm_params:
+      model: github_copilot/gpt-5.6-terra
+      extra_headers: *latest_copilot_headers
+  - model_name: gpt-5.6-luna
+    model_info:
+      mode: responses
+    litellm_params:
+      model: github_copilot/gpt-5.6-luna
+      extra_headers: *latest_copilot_headers
   # --- Google Gemini ---
   - model_name: gemini-2.5-pro
     litellm_params:
